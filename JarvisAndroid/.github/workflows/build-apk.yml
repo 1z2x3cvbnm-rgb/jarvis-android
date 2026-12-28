@@ -1,5 +1,8 @@
-
-name: Build Jarvis Android APK
+- name: Build APK
+  working-directory: android
+  run: |
+    chmod +x gradlew
+    ./gradlew assembleDebug --stacktrace
 
 on:
   workflow_dispatch:
